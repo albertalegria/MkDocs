@@ -1,0 +1,43 @@
+site_name: Documentació Andorra Telecom
+
+theme:
+  name: material
+  features:
+    - navigation.tabs # Posem el primer nivell del menú com a pestanyes superiors
+    - content.code.copy # Botó automàtic de "Copiar codi" als blocks
+  palette:
+    # Mode clar
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Canvia a mode fosc
+    # Mode fosc
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Canvia a mode clar
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Inici: index.md
+  - Què és MkDocs i Procés (Guia):
+    - Filosofia i Conceptes: guia_mkdocs/conceptes.md
+    - Tutorial Instal·lació i CI/CD: guia_mkdocs/tutorial.md
+  - API Externa:
+    - Autenticació: api/autenticacio.md
+  - Arquitectura:
+    - Diagrama de Sistema: arquitectura/diagrama.md
